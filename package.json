@@ -1,0 +1,8 @@
+{
+  "name": "zhongguo-stranger-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "中文匿名随机文字聊天网站 MVP",
+  "scripts": {"start": "node server.js", "dev": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
